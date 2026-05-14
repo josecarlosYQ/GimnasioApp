@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MI RUTINA E INSTRUCTOR"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- ID CLIENTE -->
+
+    <EditText
+        android:id="@+id/etIdClienteBuscar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese ID Cliente"
+        android:inputType="number"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- BOTON -->
+
+    <Button
+        android:id="@+id/btnBuscarRutina"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Rutina"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- RESULTADO -->
+
+    <TextView
+        android:id="@+id/tvResultadoRutina"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aquí aparecerá la rutina"
+        android:textSize="16sp"/>
+
+</LinearLayout>

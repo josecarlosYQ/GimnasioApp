@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESCOGER RUTINA E INSTRUCTOR"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- ID CLIENTE -->
+
+        <EditText
+            android:id="@+id/etIdCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Cliente"
+            android:inputType="number"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- RUTINAS -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rutinas Disponibles"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/tvRutinas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- INSTRUCTORES -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Instructores Disponibles"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/tvInstructores"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- IDS -->
+
+        <EditText
+            android:id="@+id/etIdRutina"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Rutina"
+            android:inputType="number"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText
+            android:id="@+id/etIdInstructor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ID Instructor"
+            android:inputType="number"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- BOTON -->
+        <Button
+            android:id="@+id/btnCargarAPI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cargar Instructores desde API"
+            android:layout_marginBottom="20dp"/>
+        <Button
+            android:id="@+id/btnAsignar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Asignar Rutina e Instructor"/>
+
+    </LinearLayout>
+
+</ScrollView>
